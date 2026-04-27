@@ -6,7 +6,9 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-	site: 'https://example.com',
+	site: 'https://alanywu.github.io',
+	base: '/intersectional-disability-edtech/',
+	trailingSlash: 'ignore',
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{
