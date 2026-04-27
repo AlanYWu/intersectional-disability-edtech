@@ -6,8 +6,8 @@ const base = import.meta.env.BASE_URL;
 ---
 
 <header>
-	<a href={base} class="skip-link">Skip to main content</a>
-	<nav>
+	<a href="#main" class="skip-link">Skip to main content</a>
+	<nav aria-label="Primary">
 		<h2><a href={base}>{SITE_TITLE}</a></h2>
 		<div class="internal-links">
 			<HeaderLink href={base}>Home</HeaderLink>
@@ -20,17 +20,22 @@ const base = import.meta.env.BASE_URL;
 	header {
 		margin: 0;
 		padding: 0 1em;
-		background: white;
-		box-shadow: 0 2px 8px rgba(var(--black), 5%);
+		background: var(--bg-elevated);
+		border-bottom: 1px solid var(--border);
+		position: relative;
 	}
 	h2 {
 		margin: 0;
 		font-size: 1em;
+		color: var(--fg-strong);
 	}
-
 	h2 a,
 	h2 a.active {
 		text-decoration: none;
+		color: var(--fg-strong);
+	}
+	h2 a:hover {
+		color: var(--accent);
 	}
 	nav {
 		display: flex;
@@ -40,28 +45,41 @@ const base = import.meta.env.BASE_URL;
 	}
 	nav a {
 		padding: 1em 0.5em;
-		color: var(--black);
-		border-bottom: 4px solid transparent;
+		color: var(--fg);
+		border-bottom: 3px solid transparent;
 		text-decoration: none;
+	}
+	nav a:hover {
+		color: var(--accent);
 	}
 	nav a.active {
 		text-decoration: none;
+		color: var(--accent);
 		border-bottom-color: var(--accent);
 	}
 	.skip-link {
 		position: absolute;
 		left: -9999px;
-		top: auto;
+		top: 0;
 		width: 1px;
 		height: 1px;
 		overflow: hidden;
+		z-index: 100;
 	}
-	.skip-link:focus {
-		position: static;
+	.skip-link:focus,
+	.skip-link:focus-visible {
+		position: absolute;
+		left: 1em;
+		top: 0.5em;
 		width: auto;
 		height: auto;
-		padding: 0.5em 1em;
+		padding: 0.6em 1em;
 		background: var(--accent);
-		color: white;
+		color: var(--accent-ink);
+		font-weight: 700;
+		border-radius: 4px;
+		text-decoration: none;
+		outline: 3px solid var(--fg-strong);
+		outline-offset: 2px;
 	}
 </style>
