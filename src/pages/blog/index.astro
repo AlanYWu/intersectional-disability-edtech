@@ -46,6 +46,10 @@ const posts = (await getCollection('blog')).sort(
 			ul li:first-child .title {
 				font-size: 2.369rem;
 			}
+			.page-title {
+				text-align: center;
+				margin-bottom: 1.5rem;
+			}
 			ul li img {
 				margin-bottom: 0.5rem;
 				border-radius: 12px;
@@ -89,7 +93,8 @@ const posts = (await getCollection('blog')).sort(
 	<body>
 		<Header />
 		<main id="main">
-			<section>
+			<h1 class="page-title">Essays</h1>
+			<section aria-label="All essays">
 				<ul>
 					{
 						posts.map((post) => (
@@ -98,7 +103,7 @@ const posts = (await getCollection('blog')).sort(
 									{post.data.heroImage && (
 										<Image width={720} height={360} src={post.data.heroImage} alt="" />
 									)}
-									<h4 class="title">{post.data.title}</h4>
+									<h2 class="title">{post.data.title}</h2>
 									<p class="date">
 										<FormattedDate date={post.data.pubDate} />
 									</p>
