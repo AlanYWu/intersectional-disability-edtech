@@ -1,9 +1,9 @@
 ---
-title: 'RQ3 — Whose Advocacy? Who Is Left Out of Digital Disability Activism'
+title: 'Whose Advocacy? Who Is Left Out of Digital Disability Activism'
 description: 'Digital disability advocacy has a representation problem. The communities that most need it are the ones least visible in it.'
 ---
 
-This is the essay I have rewritten the most times, and I am still not sure I have it right. It is the hardest one because it points the same critical lens I have been using on schools and platforms back at the disability-rights movement that the rest of this site treats as a force for good. The framing question is uncomfortable: even within the digital spaces that have done the redistribution work I described in RQ2, certain bodies dominate the frame, and certain bodies are still mostly *spoken for* rather than *heard from*.
+This is the essay I have rewritten the most times, and I am still not sure I have it right. It is the hardest one because it points the same critical lens I have been using on schools and platforms back at the disability-rights movement I have otherwise treated as a force for good. The framing question is uncomfortable: even within the digital spaces that have done the redistribution work I described earlier, certain bodies dominate the frame, and certain bodies are still mostly *spoken for* rather than *heard from*.
 
 I want to say upfront that I am writing this as a non-disabled student, and the most important sources here are disabled scholars and self-advocates. Where the strongest version of an argument is theirs, I am quoting rather than paraphrasing.
 
@@ -17,11 +17,11 @@ The point is not that nonprofits are individually bad — many of these organiza
 
 ## Self-advocacy vs. parent-advocacy
 
-The deeper structural issue is who gets to do the speaking. A great deal of the digital advocacy I described in RQ2 — Facebook groups, TikTok, COPAA-style training — is *parent* advocacy. Parents speaking on behalf of disabled children is not in itself wrong; for a young child, or for a child who does not yet have access to communication tools, parental advocacy is sometimes the only form available.
+The deeper structural issue is who gets to do the speaking. A great deal of the digital advocacy described earlier — Facebook groups, TikTok, COPAA-style training — is *parent* advocacy. Parents speaking on behalf of disabled children is not in itself wrong; for a young child, or for a child who does not yet have access to communication tools, parental advocacy is sometimes the only form available.
 
 But parent advocacy has well-documented failure modes when it becomes the dominant voice. Mingus's (2011, 2017) writing on access intimacy and forced intimacy is, for me, the clearest articulation of why: when non-disabled parents speak for disabled children in public, they tend to center their own experience of *parenting a disabled child* — exhaustion, grief, logistical burden — and the disabled child becomes the object of that narrative rather than its subject. Sins Invalid (2019) puts the corrective bluntly in the *Skin, Tooth, and Bone* principles: leadership of those most impacted, not leadership of those most photographable.
 
-The clearest test case for this is the autism-advocacy schism, which I want to discuss next.
+The clearest test case for this is the autism-advocacy schism.
 
 ## The intellectual-disability gap
 
@@ -50,9 +50,9 @@ In concrete terms for digital advocacy, I read this as four demands:
 3. **Translation as a default, not a special project.** Spanish-, Vietnamese-, Mandarin-, Arabic-, and Indigenous-language disability-advocacy content as a baseline expectation of any U.S. national disability organization.
 4. **Platform-side accountability for accessibility and demotion patterns**, including transparent reporting on which disability-related terms are demoted and why.
 
-None of these are new demands. Disability-justice organizers have been making them for at least a decade. The reason I am restating them in a class blog is that the previous five essays on this site — on assistive tech, on the digital divide, on platform-mediated IEP advocacy — all point toward the same conclusion this one does. The interventions that would actually address the inequalities I have been describing are not technological. They are political and economic.
+None of these are new demands. Disability-justice organizers have been making them for at least a decade. The reason I am restating them here is that the rest of the argument I have been building points toward the same conclusion. The interventions that would actually address the inequalities I have been describing are not technological. They are political and economic.
 
-That is an uncomfortable conclusion for an ed-tech-focused project to land on. The synthesis essay is where I try to do something with it.
+That is an uncomfortable conclusion for an ed-tech-focused project to land on.
 
 ---
 
@@ -65,7 +65,3 @@ Mingus, Mia. 2011. "Access Intimacy: The Missing Link." *Leaving Evidence* (blog
 Mingus, Mia. 2017. "Forced Intimacy: An Ableist Norm." *Leaving Evidence* (blog), August 6. https://leavingevidence.wordpress.com/2017/08/06/forced-intimacy-an-ableist-norm/.
 
 Sins Invalid. 2019. *Skin, Tooth, and Bone: The Basis of Movement Is Our People*. 2nd ed. Berkeley, CA: Sins Invalid.
-
-### Notes on unverified sources
-
-The original stub asked for "ASAN policy briefs"; ASAN publishes many, and I did not pick one to cite without knowing which you intended. Specific briefs slot naturally into §3 (intellectual-disability gap) or §4 (autism-advocacy schism). The supported-decision-making point in §3 draws on widely reported work by the Autistic Self Advocacy Network and the Center for Public Representation but does not have a specific document cited.

@@ -1,9 +1,9 @@
 ---
-title: 'RQ2 — Online Platforms and the IEP: Empowerment, with Asterisks'
+title: 'Online Platforms and the IEP: Empowerment, with Asterisks'
 description: 'Facebook groups, TikTok creators, and disability-rights organizations have transformed how families navigate special-education law. The empowerment is real — and uneven.'
 ---
 
-If RQ1 is about whether ed-tech reaches students fairly, RQ2 is about whether ed-tech reaches *families* fairly — specifically, whether the online platforms families use to learn about their children's rights have meaningfully redistributed the procedural knowledge that used to live behind a lawyer's desk.
+The previous essays asked whether ed-tech reaches students fairly. This one asks whether it reaches *families* fairly — specifically, whether the online platforms families use to learn about their children's rights have meaningfully redistributed the procedural knowledge that used to live behind a lawyer's desk.
 
 My short answer is yes. Knowledge of special-education law has moved from a small, gatekept profession to something a parent with a phone can begin to access in an evening. That is a real change, and disability-rights advocates I have read are almost uniformly clear-eyed about how much of it they owe to platforms they otherwise distrust. The asterisks come immediately after, and they get longer the closer you look.
 
@@ -39,7 +39,7 @@ The net effect is that platforms redistribute procedural knowledge while simulta
 
 The disability-rights digital ecosystem, in the United States, is overwhelmingly English-language. Spanish-language disability-justice content exists and is growing, but the dominant Facebook groups, TikTok creators, COPAA materials, and Wrightslaw-style explainer sites are written in and search-indexed in English.
 
-For multilingual families, this means the empowerment effect of RQ2 is sharply attenuated. A Spanish-, Mandarin-, Vietnamese-, Haitian-Creole-, or Arabic-speaking parent looking for the same procedural knowledge faces a much thinner online resource base, fewer creators speaking from inside their language community, and federal-rights documents that are translated unevenly and often badly. This compounds the IEP-procedural-labor problem from the previous essay: the families who most need the platform-mediated knowledge are the families whose languages the platforms least serve.
+For multilingual families, this means the empowerment effect is sharply attenuated. A Spanish-, Mandarin-, Vietnamese-, Haitian-Creole-, or Arabic-speaking parent looking for the same procedural knowledge faces a much thinner online resource base, fewer creators speaking from inside their language community, and federal-rights documents that are translated unevenly and often badly. This compounds the IEP-procedural-labor problem already noted: the families who most need the platform-mediated knowledge are the families whose languages the platforms least serve.
 
 ## Privacy and surveillance
 
@@ -47,9 +47,9 @@ A final asterisk that gets less attention than I think it should. Parents in spe
 
 I do not have a clean policy answer here. The choice between getting good advice on your child's IEP and protecting your child's data should not be a choice the platforms are forcing parents to make. But the disability-justice analysis has to name that it currently is one, and that the families with the most acute need for advice are the families least positioned to refuse the data trade.
 
-## Where this leaves RQ2
+## Taking stock
 
-Online platforms have meaningfully redistributed special-education expertise. They have also routed that redistribution through algorithms, language defaults, and data practices that re-introduce the very inequalities the redistribution was supposed to address. The empowerment is real. The asterisks are also real. RQ3 will pick up the thread by asking who, even within the empowered group, still does not get spoken of — and who does not get to do the speaking.
+Online platforms have meaningfully redistributed special-education expertise. They have also routed that redistribution through algorithms, language defaults, and data practices that re-introduce the very inequalities the redistribution was supposed to address. The empowerment is real. The asterisks are also real.
 
 ---
 
@@ -60,7 +60,3 @@ Assistance to States for the Education of Children with Disabilities. 2006. 34 C
 Council of Parent Attorneys and Advocates (COPAA). n.d. "Special Education Advocate Training (SEAT)." Accessed 2026. https://www.copaa.org.
 
 Wright, Peter W. D., and Pamela Darr Wright. n.d. *Wrightslaw: Special Education Law*. Hartfield, VA: Harbor House Law Press. https://www.wrightslaw.com.
-
-### Notes on unverified sources
-
-The original stub asked for "Petersen on disability TikTok (2022, 2024)." I could not identify a specific Petersen work matching that description (Anne Helen Petersen has written adjacent culture criticism but I cannot verify a 2022 or 2024 piece on disability TikTok specifically). The shadowbanning, demonetization, and "cure"-content patterns in §3 are widely reported by creators and covered in trade press; if you have specific cites from `lit_rq2_digital_advocacy.md`, those slot in there.
