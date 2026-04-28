@@ -2,12 +2,11 @@
 import { getCollection } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
-import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 
-const posts = (await getCollection('blog')).sort(
-	(a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf(),
+const posts = (await getCollection('blog')).sort((a, b) =>
+	a.id.localeCompare(b.id),
 );
 const base = import.meta.env.BASE_URL;
 ---
@@ -47,10 +46,7 @@ const base = import.meta.env.BASE_URL;
 								<a href={`${base}blog/${post.id}/`}>
 									<span class="post-title">{post.data.title}</span>
 								</a>
-								<p class="post-meta">
-									<FormattedDate date={post.data.pubDate} /> ·{' '}
-									<span>{post.data.description}</span>
-								</p>
+								<p class="post-meta">{post.data.description}</p>
 							</li>
 						))
 					}
