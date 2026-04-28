@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="modelsTitle">
+  <title id="modelsTitle">Three frames of disability</title>
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#7a2e2a" stroke-width="0.8" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="420" fill="#faf6ee"/>
+
+  <g transform="translate(120,210)">
+    <circle r="100" fill="white" stroke="#1c1a16" stroke-width="2"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="22" fill="#1c1a16">MEDICAL</text>
+    <text x="0" y="14" text-anchor="middle" font-family="Crimson Pro, Georgia, serif" font-size="13" fill="#6b655a" font-style="italic">deficit in the body</text>
+  </g>
+
+  <g transform="translate(360,210)">
+    <circle r="100" fill="white" stroke="#1c1a16" stroke-width="2"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="22" fill="#1c1a16">SOCIAL</text>
+    <text x="0" y="14" text-anchor="middle" font-family="Crimson Pro, Georgia, serif" font-size="13" fill="#6b655a" font-style="italic">produced by environments</text>
+  </g>
+
+  <g transform="translate(600,210)">
+    <circle r="100" fill="url(#hatch)" stroke="#1c1a16" stroke-width="2"/>
+    <circle r="100" fill="none" stroke="#1c1a16" stroke-width="2"/>
+    <text x="0" y="-10" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="20" fill="#1c1a16">JUSTICE</text>
+    <text x="0" y="14" text-anchor="middle" font-family="Crimson Pro, Georgia, serif" font-size="12" fill="#6b655a" font-style="italic">at the intersection of</text>
+    <text x="0" y="30" text-anchor="middle" font-family="Crimson Pro, Georgia, serif" font-size="12" fill="#6b655a" font-style="italic">race, class, gender, access</text>
+  </g>
+
+  <g stroke="#1c1a16" stroke-width="1.5" fill="none">
+    <path d="M220 210 L260 210" marker-end="url(#arrow)"/>
+    <path d="M460 210 L500 210" marker-end="url(#arrow)"/>
+  </g>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c1a16"/>
+    </marker>
+  </defs>
+
+  <text x="360" y="60" text-anchor="middle" font-family="Caveat, cursive" font-size="28" fill="#7a2e2a">three frames →</text>
+</svg>

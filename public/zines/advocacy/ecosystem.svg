@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" role="img" aria-labelledby="ecoTitle">
+  <title id="ecoTitle">Digital advocacy ecosystem map</title>
+  <rect width="720" height="460" fill="#faf6ee"/>
+
+  <g font-family="Crimson Pro, Georgia, serif" font-size="13" fill="#1c1a16">
+    <g transform="translate(160,140)">
+      <rect x="-80" y="-32" width="160" height="64" fill="white" stroke="#1f6e6e" stroke-width="2"/>
+      <text x="0" y="-6" text-anchor="middle" font-weight="600">Facebook groups</text>
+      <text x="0" y="14" text-anchor="middle" font-style="italic" fill="#6b655a">parent-led, IEP/504</text>
+    </g>
+
+    <g transform="translate(560,140)">
+      <rect x="-80" y="-32" width="160" height="64" fill="white" stroke="#e07b5f" stroke-width="2"/>
+      <text x="0" y="-6" text-anchor="middle" font-weight="600">TikTok creators</text>
+      <text x="0" y="14" text-anchor="middle" font-style="italic" fill="#6b655a">disability rights, viral</text>
+    </g>
+
+    <g transform="translate(360,260)">
+      <rect x="-90" y="-32" width="180" height="64" fill="white" stroke="#1c1a16" stroke-width="2"/>
+      <text x="0" y="-6" text-anchor="middle" font-weight="600">Wrightslaw / COPAA</text>
+      <text x="0" y="14" text-anchor="middle" font-style="italic" fill="#6b655a">institutional knowledge</text>
+    </g>
+
+    <g transform="translate(160,380)">
+      <rect x="-80" y="-32" width="160" height="64" fill="white" stroke="#1f6e6e" stroke-width="2"/>
+      <text x="0" y="-6" text-anchor="middle" font-weight="600">Petitions</text>
+      <text x="0" y="14" text-anchor="middle" font-style="italic" fill="#6b655a">district-pressure campaigns</text>
+    </g>
+
+    <g transform="translate(560,380)">
+      <rect x="-95" y="-32" width="190" height="64" fill="#fffbe9" stroke="#7a2e2a" stroke-width="2"/>
+      <text x="0" y="-6" text-anchor="middle" font-weight="600">Disability-justice nets</text>
+      <text x="0" y="14" text-anchor="middle" font-style="italic" fill="#6b655a">grassroots, often offline</text>
+    </g>
+  </g>
+
+  <g stroke="#1c1a16" stroke-width="1.2" fill="none" stroke-dasharray="4 3">
+    <path d="M160 172 L 360 228"/>
+    <path d="M560 172 L 360 228"/>
+    <path d="M160 348 L 360 292"/>
+    <path d="M560 348 L 360 292"/>
+    <path d="M160 172 Q 360 60 560 172"/>
+    <path d="M160 380 Q 360 460 560 380"/>
+  </g>
+
+  <text x="360" y="40" text-anchor="middle" font-family="Caveat, cursive" font-size="24" fill="#7a2e2a">information &amp; tactics travel between</text>
+  <text x="360" y="446" text-anchor="middle" font-family="Caveat, cursive" font-size="20" fill="#7a2e2a">access to each layer is uneven</text>
+</svg>

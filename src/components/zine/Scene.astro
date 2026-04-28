@@ -1,0 +1,116 @@
+---
+import type { Scene } from "../../zines/types";
+import { renderBlock, renderInline } from "../../zines/markdown";
+
+interface Props {
+  scene: Scene;
+  index: number;
+  mode: "scrolly" | "paged";
+}
+
+const { scene, index, mode } = Astro.props;
+
+const motionAttr =
+  mode === "scrolly" && scene.motion?.enter ? scene.motion.enter : null;
+const stickyAttr =
+  mode === "scrolly" && scene.motion?.sticky ? "true" : null;
+
+const base = import.meta.env.BASE_URL;
+const baseNoTrail = base.endsWith("/") ? base.slice(0, -1) : base;
+function withBase(href: string): string {
+  if (!href.startsWith("/") || href.startsWith("//")) return href;
+  if (base !== "/" && href.startsWith(base)) return href;
+  return `${baseNoTrail}${href}`;
+}
+function rebaseLinks(html: string): string {
+  return html.replace(
+    /href="(\/[^"]*)"/g,
+    (_m, h) => `href="${withBase(h)}"`,
+  );
+}
+const bodyHtml = scene.body ? rebaseLinks(renderBlock(scene.body)) : "";
+const labelHtml = scene.stat ? rebaseLinks(renderInline(scene.stat.label)) : "";
+const imgSrc = scene.image ? withBase(scene.image.src) : "";
+---
+
+<section
+  id={`scene-${scene.id}`}
+  class={`scene scene-${scene.kind}`}
+  data-motion={motionAttr}
+  data-sticky={stickyAttr}
+  aria-labelledby={scene.heading ? `heading-${scene.id}` : undefined}
+>
+  {mode === "paged" && (
+    <span class="scene-num" aria-hidden="true">
+      № {String(index + 1).padStart(2, "0")}
+    </span>
+  )}
+
+  {scene.kind === "title" && (
+    <div class="zine-title">
+      <h1 id={`heading-${scene.id}`}>{scene.heading}</h1>
+      {scene.body && <p class="subtitle">{scene.body}</p>}
+    </div>
+  )}
+
+  {scene.kind === "story" && (
+    <>
+      {scene.heading && <h2 id={`heading-${scene.id}`}>{scene.heading}</h2>}
+      {scene.body && <div set:html={bodyHtml} />}
+    </>
+  )}
+
+  {scene.kind === "body" && (
+    <>
+      {scene.heading && (
+        <h2 id={`heading-${scene.id}`} class="with-highlight">
+          {scene.heading}
+        </h2>
+      )}
+      {scene.body && <div set:html={bodyHtml} />}
+    </>
+  )}
+
+  {scene.kind === "callout" && (
+    <div class="card">
+      {scene.heading && <h2 id={`heading-${scene.id}`}>{scene.heading}</h2>}
+      {scene.body && <div set:html={bodyHtml} />}
+    </div>
+  )}
+
+  {scene.kind === "stat" && scene.stat && (
+    <>
+      <div class="value" aria-label={`${scene.stat.value} — ${scene.stat.label}`}>
+        {scene.stat.value}
+      </div>
+      <div class="label" set:html={labelHtml} />
+      {scene.stat.source && (
+        <div class="source">— {scene.stat.source}</div>
+      )}
+    </>
+  )}
+
+  {scene.kind === "quote" && scene.pullquote && (
+    <>
+      <blockquote>{scene.pullquote.text}</blockquote>
+      {scene.pullquote.attribution && (
+        <span class="attribution">— {scene.pullquote.attribution}</span>
+      )}
+    </>
+  )}
+
+  {scene.kind === "image" && scene.image && (
+    <figure>
+      {scene.heading && <h2 id={`heading-${scene.id}`}>{scene.heading}</h2>}
+      <img src={imgSrc} alt={scene.image.alt} loading="lazy" />
+      {scene.image.caption && <figcaption>{scene.image.caption}</figcaption>}
+    </figure>
+  )}
+
+  {scene.kind === "endnote" && (
+    <>
+      {scene.heading && <h2 id={`heading-${scene.id}`}>{scene.heading}</h2>}
+      {scene.body && <div set:html={bodyHtml} />}
+    </>
+  )}
+</section>

@@ -1,0 +1,345 @@
+/* ============================================================
+   Zine — shared stylesheet for both Scrolly and Paginated modes
+   ============================================================ */
+
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Anton&family=Caveat:wght@500;700&display=swap");
+
+:root {
+  --zine-paper: #faf6ee;
+  --zine-paper-shadow: rgba(60, 40, 0, 0.07);
+  --zine-text: #1c1a16;
+  --zine-muted: #6b655a;
+  --zine-accent-primary: #3a3f8c;
+  --zine-accent-secondary: #d4a017;
+  --zine-accent-ink: #7a2e2a;
+
+  --zine-serif: "Crimson Pro", Georgia, "Iowan Old Style", serif;
+  --zine-display: "Anton", "Helvetica Neue", Impact, sans-serif;
+  --zine-hand: "Caveat", "Comic Sans MS", cursive;
+}
+
+/* ===== Paper canvas ===== */
+.zine {
+  background: var(--zine-paper);
+  color: var(--zine-text);
+  font-family: var(--zine-serif);
+  font-size: 18px;
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+}
+.zine::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.4 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.6'/></svg>");
+  opacity: 0.04;
+  mix-blend-mode: multiply;
+  z-index: 0;
+}
+.zine > * { position: relative; z-index: 1; }
+
+/* ===== Header bar ===== */
+.zine-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--zine-paper);
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.18);
+  padding: 14px 24px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  font-family: var(--zine-serif);
+  font-size: 14px;
+}
+.zine-header .zine-crumbs { color: var(--zine-muted); }
+.zine-header a { color: var(--zine-accent-primary); text-decoration: underline; }
+
+.zine-mode-toggle {
+  font-family: var(--zine-serif);
+  font-size: 13px;
+  background: transparent;
+  border: 1px solid var(--zine-text);
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: var(--zine-text);
+}
+.zine-mode-toggle:hover { background: var(--zine-text); color: var(--zine-paper); }
+.zine-mode-toggle:focus-visible {
+  outline: 3px solid var(--zine-accent-secondary);
+  outline-offset: 2px;
+}
+
+/* ===== Title block ===== */
+.zine-title {
+  padding: 64px 24px 32px;
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: left;
+}
+.zine-title h1 {
+  font-family: var(--zine-display);
+  font-weight: 400;
+  font-size: clamp(40px, 7vw, 80px);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  margin: 0 0 16px;
+  color: var(--zine-text);
+}
+.zine-title .subtitle {
+  font-style: italic;
+  color: var(--zine-muted);
+  font-size: 20px;
+  max-width: 56ch;
+}
+.zine-title .meta {
+  margin-top: 24px;
+  font-family: var(--zine-hand);
+  font-size: 22px;
+  color: var(--zine-accent-ink);
+  transform: rotate(-1.5deg);
+  display: inline-block;
+}
+
+/* ===== Generic scene wrapper ===== */
+.scene {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+.scene h2 {
+  font-family: var(--zine-display);
+  font-weight: 400;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.05;
+  margin: 0 0 16px;
+  color: var(--zine-text);
+}
+.scene h2.with-highlight {
+  background: linear-gradient(
+    transparent 60%,
+    color-mix(in srgb, var(--zine-accent-secondary) 70%, transparent) 60%
+  );
+  display: inline;
+  padding: 0 4px;
+}
+.scene p { margin: 0 0 1em; }
+.scene a { color: var(--zine-accent-primary); text-decoration: underline; }
+
+/* ===== Scene kinds ===== */
+
+/* Story — narrative vignettes */
+.scene-story h2 {
+  font-family: var(--zine-serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 28px;
+}
+
+/* Callout — slightly rotated paper card */
+.scene-callout {
+  max-width: 680px;
+}
+.scene-callout .card {
+  background: color-mix(in srgb, var(--zine-accent-secondary) 20%, var(--zine-paper));
+  border: 2px solid var(--zine-text);
+  padding: 28px 32px;
+  transform: rotate(-1.2deg);
+  box-shadow: 6px 6px 0 var(--zine-paper-shadow);
+  position: relative;
+}
+.scene-callout .card::before {
+  content: "";
+  position: absolute;
+  top: -10px; left: 50%;
+  width: 60px; height: 18px;
+  background: rgba(255, 220, 100, 0.6);
+  transform: translateX(-50%) rotate(2deg);
+  border: 1px dashed rgba(0,0,0,0.2);
+}
+
+/* Stat — poster style */
+.scene-stat {
+  text-align: center;
+  padding: 80px 24px;
+}
+.scene-stat .value {
+  font-family: var(--zine-display);
+  font-size: clamp(80px, 18vw, 200px);
+  line-height: 0.85;
+  color: var(--zine-accent-ink);
+  letter-spacing: -0.03em;
+  text-shadow: 4px 4px 0 var(--zine-accent-secondary);
+}
+.scene-stat .label {
+  font-family: var(--zine-serif);
+  font-size: 22px;
+  max-width: 32ch;
+  margin: 24px auto 8px;
+  line-height: 1.35;
+}
+.scene-stat .source {
+  font-family: var(--zine-serif);
+  font-size: 12px;
+  color: var(--zine-muted);
+  font-style: italic;
+}
+
+/* Quote — pull quote */
+.scene-quote {
+  max-width: 760px;
+  padding: 56px 24px;
+}
+.scene-quote blockquote {
+  font-family: var(--zine-display);
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+  margin: 0;
+  padding: 0 0 0 24px;
+  border-left: 6px solid var(--zine-accent-ink);
+  color: var(--zine-text);
+}
+.scene-quote blockquote::before { content: "“"; color: var(--zine-accent-ink); }
+.scene-quote blockquote::after { content: "”"; color: var(--zine-accent-ink); }
+.scene-quote .attribution {
+  display: block;
+  margin-top: 18px;
+  font-family: var(--zine-hand);
+  font-size: 22px;
+  color: var(--zine-accent-ink);
+  transform: rotate(-0.8deg);
+  text-align: right;
+}
+
+/* Image */
+.scene-image figure { margin: 0; }
+.scene-image img,
+.scene-image .image-frame {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid rgba(0,0,0,0.2);
+  background: white;
+  box-shadow: 8px 8px 0 var(--zine-paper-shadow);
+}
+.scene-image figcaption {
+  margin-top: 12px;
+  font-family: var(--zine-hand);
+  font-size: 18px;
+  color: var(--zine-accent-ink);
+  transform: rotate(-0.6deg);
+  display: inline-block;
+}
+
+/* Endnote */
+.scene-endnote {
+  border-top: 1px dashed rgba(0,0,0,0.25);
+  padding-top: 32px;
+}
+.scene-endnote h2 { font-size: 24px; font-family: var(--zine-serif); font-weight: 600; }
+
+/* ===== Marginalia (decorative, hidden from screen readers) ===== */
+.marginalia {
+  font-family: var(--zine-hand);
+  color: var(--zine-accent-ink);
+  font-size: 22px;
+  transform: rotate(-2deg);
+  display: inline-block;
+}
+
+/* ===== Footer ===== */
+.zine-footer {
+  max-width: 760px;
+  margin: 64px auto 0;
+  padding: 32px 24px 64px;
+  border-top: 1px dashed rgba(0,0,0,0.25);
+  font-size: 14px;
+  color: var(--zine-muted);
+}
+
+/* ============================================================
+   Scrolly mode — sticky-image scenes, scroll-triggered reveals
+   ============================================================ */
+.zine[data-mode="scrolly"] .scene {
+  opacity: 1;
+}
+.zine[data-mode="scrolly"] .scene[data-motion="fade"] { opacity: 0; transition: opacity 800ms ease-out; }
+.zine[data-mode="scrolly"] .scene[data-motion="slide-up"] {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity 700ms ease-out, transform 700ms ease-out;
+}
+.zine[data-mode="scrolly"] .scene[data-motion="type-in"] { opacity: 0; transition: opacity 600ms; }
+
+.zine[data-mode="scrolly"] .scene.is-visible {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* Sticky scenes — disabled in v1.
+   `position: sticky` on a flat scene list has no constraining container,
+   so the sticky element overlaps every scene that follows. A real
+   scrollytelling sticky needs a 2-column group with an explicit height.
+   Authoring the `motion.sticky` flag is preserved for a future layout. */
+
+/* ============================================================
+   Paged mode — discrete, no animation, full keyboard nav
+   ============================================================ */
+.zine[data-mode="paged"] .scene {
+  border-bottom: 1px solid rgba(0,0,0,0.1);
+  padding-bottom: 64px;
+}
+.zine[data-mode="paged"] .scene:last-of-type {
+  border-bottom: none;
+}
+
+/* Page number badge in paged mode */
+.zine[data-mode="paged"] .scene-num {
+  font-family: var(--zine-hand);
+  color: var(--zine-muted);
+  font-size: 18px;
+  display: block;
+  margin-bottom: 8px;
+}
+.zine[data-mode="scrolly"] .scene-num { display: none; }
+
+/* ============================================================
+   Reduced motion — disable rotation, fades, slide-ups everywhere
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .zine .scene-callout .card,
+  .zine .scene-callout .card::before,
+  .zine .scene-quote .attribution,
+  .zine .scene-image figcaption,
+  .zine .marginalia,
+  .zine .zine-title .meta {
+    transform: none !important;
+  }
+  .zine[data-mode="scrolly"] .scene[data-motion] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* ============================================================
+   Mobile
+   ============================================================ */
+@media (max-width: 640px) {
+  .zine-header { padding: 12px 16px; flex-wrap: wrap; }
+  .scene, .zine-title, .zine-quote, .zine-footer { padding-left: 16px; padding-right: 16px; }
+}
+
+/* ============================================================
+   Print — paginated mode is the print-friendly version
+   ============================================================ */
+@media print {
+  .zine-header, .zine-mode-toggle { display: none; }
+  .zine { background: white; }
+  .zine::before { display: none; }
+  .scene { page-break-inside: avoid; }
+}
